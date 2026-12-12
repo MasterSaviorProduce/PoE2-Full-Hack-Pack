@@ -1,4 +1,4 @@
-# PoE2 Full Hack Pack
+# Path of Exile 2 Full Hack Pack
 
 Download: soon
 
